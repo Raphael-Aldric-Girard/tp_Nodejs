@@ -15,3 +15,10 @@
 * Le contenu reste le même il faut relancer le serveur depuis le terminal
 * Le code d’état 200 correspond à "OK" (source : https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module-fr)
 * le changement se fait sans rdémarrer le serveur
+
+## Mission 2
+
+* Dans la console il y a /favicon.ico   
+
+## Mission 3 
+* on peut en changer le nom afficher
